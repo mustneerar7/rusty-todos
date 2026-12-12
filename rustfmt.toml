@@ -1,0 +1,4 @@
+# Used by `cargo fmt` and by format-on-save (rust-analyzer runs rustfmt).
+edition = "2024"
+hard_tabs = false
+tab_spaces = 2

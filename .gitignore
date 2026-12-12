@@ -1,0 +1,4 @@
+/target
+
+# local database created by the app
+*.db
