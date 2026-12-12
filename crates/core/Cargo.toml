@@ -1,0 +1,10 @@
+[package]
+name = "todos-core"
+description = "Todo data and storage, shared by every interface."
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+dirs.workspace = true
+rusqlite.workspace = true
+thiserror.workspace = true

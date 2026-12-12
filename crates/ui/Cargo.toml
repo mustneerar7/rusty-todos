@@ -1,0 +1,13 @@
+[package]
+name = "todos-ui"
+description = "Desktop todo app built with GPUI."
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+todos-core.workspace = true
+anyhow.workspace = true
+env_logger.workspace = true
+gpui.workspace = true
+gpui_platform.workspace = true
+unicode-segmentation.workspace = true

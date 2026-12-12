@@ -1,0 +1,14 @@
+[package]
+name = "todos-cli"
+description = "An interactive todo list in the terminal."
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "todos"
+path = "src/main.rs"
+
+[dependencies]
+todos-core.workspace = true
+anyhow.workspace = true
+thiserror.workspace = true

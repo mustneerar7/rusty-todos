@@ -1,8 +1,21 @@
-[package]
-name = "rusty"
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
 version = "0.1.0"
 edition = "2024"
 
-[dependencies]
-dirs = "7.0.0"
-rusqlite = { version = "0.44.0", features = ["bundled"] }
+[workspace.dependencies]
+todos-core = { path = "crates/core" }
+anyhow = "1"
+dirs = "7"
+env_logger = "0.11"
+gpui = "0.3"
+# - font-kit: the macOS text system. Without it no text is drawn at all.
+# - runtime_shaders: compile Metal shaders when the app starts instead of at
+#   build time, so macOS builds don't need the full Xcode app.
+gpui_platform = { version = "0.3", features = ["font-kit", "runtime_shaders"] }
+rusqlite = { version = "0.44", features = ["bundled"] }
+thiserror = "2"
+unicode-segmentation = "1"
